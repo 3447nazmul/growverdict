@@ -2,7 +2,7 @@
 
 ![growverdict demo](examples/demo.png)
 
-Plot and plant spacing in, layout, counts, water and shopping list out. One tiny pure-Rust binary (461 KB, zero crates,
+Plot and plant spacing in, layout, counts, water and shopping list out. One tiny pure-Rust binary (472 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
